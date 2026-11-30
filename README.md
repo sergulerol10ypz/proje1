@@ -3,7 +3,7 @@ ilk proje ödevim
 # BIL545 - Proje 1: Orman Sıcak Nokta Verilerinde Birliktelik Analizi (B Seçeneği)
 
 ## 1. Sunum Videosu
-* **Video Bağlantısı:** <img width="1477" height="620" alt="image" src="https://github.com/user-attachments/assets/b3a99d2f-3db5-4352-a094-3785eed901cf" />
+* **Video Bağlantısı:** https://drive.google.com/file/d/1l_EHuLGB2hQv0lTmJyMSk-4S9b9Ehku4/view?usp=drive_link
 Google Drive Sunum Videosu Bağlantısını Buraya Ekleyin]
 * *Not: Bağlantı paylaşım ayarı "Bağlantıya sahip olan herkes görüntüleyebilir" olarak ayarlanmıştır.*
 
